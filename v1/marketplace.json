@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "luggi-community",
+  "name": "Luggi Community Marketplace",
+  "description": "Community-curated OpenAPI specs ready for one-click setup in Luggi.",
+  "homepageURL": "https://github.com/maex-milian/luggi-community-marketplace",
+  "updatedAt": "2026-12-27T00:13:00Z",
+  "items": [
+    {
+      "id": "openproject",
+      "name": "OpenProject",
+      "summary": "Manage projects, work packages, sprints, versions, and meetings on your self-hosted OpenProject instance.",
+      "category": "Productivity",
+      "version": "3.0.0",
+      "specURL": "https://community.openproject.org/api/v3/spec.json",
+      "baseURL": null,
+      "requiresCustomBaseURL": true,
+      "docsURL": "https://www.openproject.org/docs/api/",
+      "developerPortalPath": "/my/access_tokens",
+      "iconSymbol": "checklist",
+      "accentColor": "#1A67A3",
+      "tags": ["projects", "work-packages", "scrum", "self-hosted", "bearer"],
+      "authType": "bearer",
+      "setupGuideURL": "guides/openproject.md",
+      "customSkillNotes": "OpenProject is self-hosted; always use the configured instance base URL. Inspect projects and work packages before modifying or creating items."
+    }
+  ]
+}
